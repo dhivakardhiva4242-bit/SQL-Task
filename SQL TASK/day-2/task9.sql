@@ -1,0 +1,1 @@
+select SUM(Marks) as Total_Marks from Students;

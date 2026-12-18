@@ -1,0 +1,1 @@
+select AVG(Marks) as Average_Marks from Students;

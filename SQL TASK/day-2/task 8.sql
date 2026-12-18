@@ -1,0 +1,1 @@
+select COUNT(*) AS Total_Students from Students;
