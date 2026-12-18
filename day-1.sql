@@ -8,8 +8,8 @@ create table Student (
     Department varchar(50));
 
 insert into Student VALUES
-(1,'Dhiva',19,'ECE'),(2,'Mathi',18,'CSE'),(3,'Kavin',20,'ECE'),
-(4,'Pravin',17, 'EEE'),(5,'Praveen',21,'CSE');
+(1,'Dhiva',19,'AIDS'),(2,'Mathi',18,'IT'),(3,'kavin',18,'CSE'),
+(4,'Pravin',17, 'IT'),(5,'Praveen',21,'CSE');
 
 select*from Student;
 
