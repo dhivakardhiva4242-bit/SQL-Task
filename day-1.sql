@@ -5,7 +5,7 @@ create table Student (
     ID int primary key,
     Name varchar(50),
     Age int,
-    Department varchar(30));
+    Department varchar(50));
 
 insert into Student VALUES
 (1,'Dhiva',19,'ECE'),(2,'Mathi',18,'CSE'),(3,'Kavin',20,'ECE'),
