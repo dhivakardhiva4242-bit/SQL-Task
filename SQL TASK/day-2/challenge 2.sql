@@ -1,1 +1,1 @@
-select COUNT(DISTINCT Age) AS Different_Ages from Students;
+select count(Age) as Different_Ages from Students;
